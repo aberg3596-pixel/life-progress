@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f8e8ef"><meta name="description" content="LIFE PROGRESS — твоя система личного развития"><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png"><link rel="apple-touch-icon" href="/icons/icon-192.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="stylesheet" href="/styles.css"><title>LIFE PROGRESS — Y2K Edition</title>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar"><div class="brand"><span class="brand-mark">✦</span><div><b>LIFE</b><small>GLAM PROGRESS</small></div></div><div class="side-label">МОЯ СИСТЕМА</div><button class="nav-item active" data-page="dashboard"><span>⌂</span> Обзор</button><button class="nav-item" data-page="achievements"><span>✧</span> Достижения</button><button class="nav-item" data-page="coach"><span>♡</span> AI-коуч</button><div class="side-label vectors-label">МОИ ВЕКТОРЫ</div><div id="sideVectors"></div><div class="sidebar-bottom"><div class="ai-status"><span class="status-dot" id="aiDot"></span><div><b id="aiStatus">Проверяем ИИ…</b><small id="aiModel">Локальный режим</small></div></div><button class="nav-item" data-page="settings"><span>⚙</span> Настройки и данные</button></div></aside>
+  <main class="main"><header class="topbar"><div><div class="eyebrow" id="eyebrow">ТВОЙ ЛИЧНЫЙ ПРОГРЕСС</div><h1 id="pageTitle">Твоя жизнь. Твой прогресс.</h1></div><div class="top-actions"><span class="today" id="today"></span><button class="avatar" title="Профиль">♡</button></div></header><div id="pageContent"></div><footer>Маленькие реальные шаги складываются в большие перемены. <span>✦</span></footer></main>
+</div>
+<div class="mobile-nav"><button data-page="dashboard" class="active">⌂<small>Обзор</small></button><button data-page="achievements">✧<small>Записи</small></button><button data-page="coach">♡<small>AI-коуч</small></button><button data-page="settings">⚙<small>Данные</small></button></div>
+<div class="toast" id="toast"></div>
+<script src="/app.js"></script>
+<script>if ('serviceWorker' in navigator) { window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(err => console.warn('Service worker registration failed:', err))); }</script>
+</body></html>
